@@ -25,6 +25,7 @@
                 <li><a href="contacts.html" aria-current="page">Контакти</a></li>
             </ul>
         </nav>
+        <button type="button" id="theme-toggle" class="btn-theme">🌙 Тема</button>
     </header>
 
     <main>
@@ -41,7 +42,7 @@
 
         <section>
             <h2>Форма зворотного зв'язку</h2>
-            <form action="#" method="post">
+            <form action="#" method="post" novalidate>
                 <div>
                     <label for="contact-name">Ім'я:</label>
                     <input type="text" id="contact-name" name="name" required>
@@ -58,6 +59,7 @@
                     <span class="error-msg">Будь ласка, напишіть текст повідомлення</span>
                 </div>
                 <button type="submit">Надіслати</button>
+                <div id="form-success-msg" class="success-msg"></div>
             </form>
         </section>
     </main>
@@ -65,5 +67,6 @@
     <footer>
         <p>© 2026 StudyFlow. Усі права захищено.</p>
     </footer>
+<script src="./js/main.js"></script>
 </body>
 </html>

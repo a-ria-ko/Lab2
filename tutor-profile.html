@@ -25,6 +25,7 @@
                 <li><a href="contacts.html">Контакти</a></li>
             </ul>
         </nav>
+        <button type="button" id="theme-toggle" class="btn-theme">🌙 Тема</button>
     </header>
 
     <main>
@@ -43,7 +44,7 @@
 
         <section>
             <h2>Записатися на пробне заняття</h2>
-            <form action="#" method="post">
+            <form action="#" method="post" novalidate>
                 <div>
                     <label for="student-name">Ваше ім'я:</label>
                     <input type="text" id="student-name" name="student_name" required>
@@ -64,6 +65,7 @@
                     <textarea id="lesson-goal" name="lesson_goal" rows="4" placeholder="Наприклад: підготовка до НМТ або розмовна практика"></textarea>
                 </div>
                 <button type="submit">Надіслати заявку</button>
+                <div id="form-success-msg-tutor" class="success-msg"></div>
             </form>
         </section>
     </main>
@@ -71,5 +73,6 @@
     <footer>
         <p>© 2026 StudyFlow. Усі права захищено.</p>
     </footer>
+<script src="./js/main.js"></script>
 </body>
 </html>
