@@ -113,3 +113,50 @@ input:user-invalid + .error-msg,
 textarea:user-invalid + .error-msg {
     display: block;
 }
+
+/* Темна тема */
+body.dark-theme {
+    --color-bg: #1E293B;
+    --color-bg-alt: #0F172A;
+    --color-text: #F8FAFC;
+    --color-text-muted: #94A3B8;
+    --color-border: #334155;
+}
+
+.btn-theme {
+    background-color: transparent;
+    color: var(--color-text);
+    border: 1.5px solid var(--color-border);
+    padding: 0.4rem 0.85rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+}
+
+/* JS-підсвітка меню при наведенні миші */
+nav a.js-hover {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+}
+
+/* Акордеон */
+.hidden {
+    display: none;
+}
+
+/* Класи для JS-валідації форм */
+.input-error {
+    border-color: var(--color-error) !important;
+    background-color: #FEF2F2 !important;
+}
+
+.error-msg.visible {
+    display: block;
+}
+
+.success-msg {
+    margin-top: 0.5rem;
+    color: var(--color-success);
+    font-weight: 500;
+}
