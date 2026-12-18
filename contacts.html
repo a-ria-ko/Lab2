@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти — StudyFlow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="images/img2.png" alt="Логотип StudyFlow" width="150" height="40">
+        </a>
+        <nav aria-label="Головна навігація">
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="tutors.html">Каталог викладачів</a></li>
+                <li><a href="about.html">Про нас</a></li>
+                <li><a href="contacts.html" aria-current="page">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Контакти та підтримка</h1>
+        <p>Маєте запитання щодо роботи платформи або хочете стати викладачем? Напишіть нам!</p>
+
+        <section>
+            <h2>Наші контакти</h2>
+            <ul>
+                <li><strong>Email:</strong> <a href="mailto:support@studyflow.ua">support@studyflow.ua</a></li>
+                <li><strong>Телефон:</strong> <a href="tel:+380441234567">+38 (044) 123-45-67</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Форма зворотного зв'язку</h2>
+            <form action="#" method="post">
+                <div>
+                    <label for="contact-name">Ім'я:</label>
+                    <input type="text" id="contact-name" name="name" required>
+                </div>
+                <div>
+                    <label for="contact-email">Email:</label>
+                    <input type="email" id="contact-email" name="email" required>
+                </div>
+                <div>
+                    <label for="contact-message">Повідомлення:</label>
+                    <textarea id="contact-message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit">Надіслати</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 StudyFlow. Усі права захищено.</p>
+    </footer>
+</body>
+</html>
