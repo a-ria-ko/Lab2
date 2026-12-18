@@ -1,0 +1,73 @@
+/* Планшети (до 900px) */
+@media (max-width: 900px) {
+    h1 { font-size: 1.85rem; }
+    h2 { font-size: 1.4rem; }
+
+    section {
+        padding: 1.5rem;
+    }
+}
+
+/* Мобільні пристрої (до 768px) — Адаптивне бургер-меню */
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+        padding: 0.85rem 1.25rem;
+    }
+
+    .nav-toggle-label {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        padding: 0.4rem;
+    }
+
+    .nav-toggle-label span {
+        width: 26px;
+        height: 3px;
+        background-color: var(--color-text);
+        border-radius: 3px;
+        transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+
+    header nav {
+        width: 100%;
+        display: none;
+        margin-top: 1rem;
+        border-top: 1px solid var(--color-border);
+        padding-top: 0.75rem;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    /* Відкриття меню при натисканні */
+    .nav-toggle:checked ~ nav {
+        display: block;
+    }
+
+    /* Анімація іконки бургера в хрестик */
+    .nav-toggle:checked + .nav-toggle-label span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .nav-toggle:checked + .nav-toggle-label span:nth-child(2) {
+        opacity: 0;
+    }
+    .nav-toggle:checked + .nav-toggle-label span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    main {
+        margin: 1rem auto;
+        padding: 0 1rem;
+    }
+
+    h1 { font-size: 1.6rem; }
+
+    .tutors-grid {
+        grid-template-columns: 1fr;
+    }
+}

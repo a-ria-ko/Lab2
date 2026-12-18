@@ -1,0 +1,99 @@
+/* Шапка сайту (Flexbox) */
+header {
+    background-color: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+    padding: 1rem 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header img {
+    border-radius: 0;
+}
+
+/* Головне меню навігації */
+nav ul {
+    list-style: none;
+    margin: 0;
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    color: var(--color-text);
+    font-weight: 500;
+    padding: 0.4rem 0.75rem;
+    border-radius: 8px;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    background-color: #EFF6FF;
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+/* Приховані елементи для бургер-меню на десктопі */
+.nav-toggle,
+.nav-toggle-label {
+    display: none;
+}
+
+/* Основний контент */
+main {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    flex: 1;
+}
+
+section {
+    background-color: var(--color-bg);
+    padding: 2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 2rem;
+}
+
+/* Сітка каталогу викладачів (CSS Grid) */
+.tutors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+footer {
+    background-color: var(--color-text);
+    color: #CBD5E1;
+    padding: 2rem 5%;
+    text-align: center;
+    margin-top: auto;
+}
+
+footer p {
+    color: #CBD5E1;
+    margin-bottom: 0.75rem;
+}
+
+footer nav ul {
+    justify-content: center;
+}
+
+footer nav a {
+    color: #FFFFFF;
+}
+
+footer nav a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--color-accent);
+}
